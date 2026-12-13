@@ -22,17 +22,6 @@
   <strong>Members:</strong> Mohan M &amp; Kusuma &nbsp;|&nbsp;
   <strong>Institution:</strong> Sambhram Institute of Technology, Bengaluru
 </p>
-## Team Contributions
-<p align="center">
-**Mohan M04 — Project Developer**
-- Developed the application and implemented its functionality.
-- Worked on the project architecture, testing, and debugging.
-
-**Kusuma (@kusuma-asyk23) — Presentation Contributor**
-- Prepared the PowerPoint presentation for the project.
-- Presented the project and explained its functionality during the presentation.
-</p>
-
 ---
 
 ## 📌 Executive Summary
@@ -275,6 +264,17 @@ The Audit Report in Tab 3 can be switched between English and Kannada. IBM Grani
 
 ---
 
+## 👥 Team Contributions
+
+**Mohan M04 — Project Developer**
+- Developed the application and implemented its functionality.
+- Worked on the project architecture, testing, and debugging.
+
+**Kusuma (@kusuma-asyk23) — Presentation Contributor**
+- Prepared the PowerPoint presentation for the project.
+- Presented the project and explained its functionality during the presentation.
+
+---
 ## 📄 License
 
 This project was built for the **Inter-Institute IBM Bob Hackathon 2026** and is provided for educational and demonstration purposes.
